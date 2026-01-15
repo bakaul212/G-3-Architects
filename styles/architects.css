@@ -209,8 +209,25 @@ main > section{
 .sponsor-companies img{
     filter: grayscale(100%);
 }
+/* Container styling */
+        .footer-container {
+            display: grid;           /* Activates Grid */
+            place-items: center;    /* Perfectly centers content vertically & horizontally */
+            background-color: #fff5eb; /* Light peach color from your image */
+            min-height: 50px;       /* Set a height to see the vertical centering */
+            width: 90%;
+            margin: 10px auto;       /* Centers the container on the page */
+            border-radius: 8px;
+            padding: 20px;
+        }
 
-
+        .footer-text {
+            color: #555555;
+            font-size: 14px;
+            text-align: center;      /* Ensures text alignment if it wraps to multiple lines */
+            margin: 0;               /* Removes default paragraph margins */
+            font-family: sans-serif;
+        }
 /* responsive media query */
 @media screen and (max-width: 576px) {
     .navbar, 
